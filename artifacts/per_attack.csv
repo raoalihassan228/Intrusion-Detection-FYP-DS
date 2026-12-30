@@ -1,0 +1,157 @@
+Model,Attack,Detected,Flows
+Logistic Regression,Bot,1.0,9
+Logistic Regression,DDoS,0.9997191537165325,10682
+Logistic Regression,DoS GoldenEye,0.8640776699029126,1854
+Logistic Regression,DoS Hulk,0.9970916947110391,24069
+Logistic Regression,DoS Slowhttptest,0.7430025445292621,393
+Logistic Regression,DoS slowloris,0.40331491712707185,724
+Logistic Regression,FTP-Patator,0.2885375494071146,253
+Logistic Regression,Heartbleed,0.0,1
+Logistic Regression,Infiltration,0.0,1
+Logistic Regression,PortScan,1.0,1
+Logistic Regression,SSH-Patator,0.007407407407407408,135
+Logistic Regression,Web Attack  Brute Force,0.0,77
+Logistic Regression,Web Attack  XSS,0.030303030303030304,66
+Random Forest,Bot,0.1111111111111111,9
+Random Forest,DDoS,0.9995319228608874,10682
+Random Forest,DoS GoldenEye,0.9541531823085221,1854
+Random Forest,DoS Hulk,0.9993352445053804,24069
+Random Forest,DoS Slowhttptest,0.2544529262086514,393
+Random Forest,DoS slowloris,0.5165745856353591,724
+Random Forest,FTP-Patator,1.0,253
+Random Forest,Heartbleed,1.0,1
+Random Forest,Infiltration,0.0,1
+Random Forest,PortScan,0.0,1
+Random Forest,SSH-Patator,0.8962962962962963,135
+Random Forest,Web Attack  Brute Force,0.922077922077922,77
+Random Forest,Web Attack  XSS,0.9696969696969697,66
+XGBoost,Bot,0.2222222222222222,9
+XGBoost,DDoS,0.9999063845721775,10682
+XGBoost,DoS GoldenEye,0.9590075512405609,1854
+XGBoost,DoS Hulk,0.9998338111263451,24069
+XGBoost,DoS Slowhttptest,0.5928753180661578,393
+XGBoost,DoS slowloris,0.994475138121547,724
+XGBoost,FTP-Patator,1.0,253
+XGBoost,Heartbleed,1.0,1
+XGBoost,Infiltration,1.0,1
+XGBoost,PortScan,0.0,1
+XGBoost,SSH-Patator,0.9851851851851852,135
+XGBoost,Web Attack  Brute Force,0.974025974025974,77
+XGBoost,Web Attack  XSS,1.0,66
+LightGBM,Bot,0.2222222222222222,9
+LightGBM,DDoS,0.9999063845721775,10682
+LightGBM,DoS GoldenEye,0.9590075512405609,1854
+LightGBM,DoS Hulk,0.9997507166895176,24069
+LightGBM,DoS Slowhttptest,0.9974554707379135,393
+LightGBM,DoS slowloris,0.7859116022099447,724
+LightGBM,FTP-Patator,1.0,253
+LightGBM,Heartbleed,1.0,1
+LightGBM,Infiltration,1.0,1
+LightGBM,PortScan,0.0,1
+LightGBM,SSH-Patator,0.9777777777777777,135
+LightGBM,Web Attack  Brute Force,1.0,77
+LightGBM,Web Attack  XSS,1.0,66
+MLP,Bot,0.0,9
+MLP,DDoS,0.9770642201834863,10682
+MLP,DoS GoldenEye,0.9579288025889967,1854
+MLP,DoS Hulk,0.9400473638289917,24069
+MLP,DoS Slowhttptest,0.1806615776081425,393
+MLP,DoS slowloris,0.6146408839779005,724
+MLP,FTP-Patator,0.5019762845849802,253
+MLP,Heartbleed,0.0,1
+MLP,Infiltration,0.0,1
+MLP,PortScan,1.0,1
+MLP,SSH-Patator,0.48148148148148145,135
+MLP,Web Attack  Brute Force,0.03896103896103896,77
+MLP,Web Attack  XSS,0.030303030303030304,66
+1D-CNN,Bot,0.1111111111111111,9
+1D-CNN,DDoS,1.0,10682
+1D-CNN,DoS GoldenEye,0.9746494066882416,1854
+1D-CNN,DoS Hulk,0.9984627529186921,24069
+1D-CNN,DoS Slowhttptest,0.3155216284987277,393
+1D-CNN,DoS slowloris,0.511049723756906,724
+1D-CNN,FTP-Patator,1.0,253
+1D-CNN,Heartbleed,1.0,1
+1D-CNN,Infiltration,0.0,1
+1D-CNN,PortScan,1.0,1
+1D-CNN,SSH-Patator,0.762962962962963,135
+1D-CNN,Web Attack  Brute Force,0.974025974025974,77
+1D-CNN,Web Attack  XSS,1.0,66
+LSTM,Bot,0.0,9
+LSTM,DDoS,1.0,10682
+LSTM,DoS GoldenEye,0.9746494066882416,1854
+LSTM,DoS Hulk,0.9989197723212431,24069
+LSTM,DoS Slowhttptest,0.2824427480916031,393
+LSTM,DoS slowloris,0.5441988950276243,724
+LSTM,FTP-Patator,0.9723320158102767,253
+LSTM,Heartbleed,1.0,1
+LSTM,Infiltration,0.0,1
+LSTM,PortScan,1.0,1
+LSTM,SSH-Patator,0.7851851851851852,135
+LSTM,Web Attack  Brute Force,0.7922077922077922,77
+LSTM,Web Attack  XSS,0.9090909090909091,66
+Transformer,Bot,0.0,9
+Transformer,DDoS,1.0,10682
+Transformer,DoS GoldenEye,0.9848975188781014,1854
+Transformer,DoS Hulk,0.9972163363662803,24069
+Transformer,DoS Slowhttptest,0.24681933842239187,393
+Transformer,DoS slowloris,0.6574585635359116,724
+Transformer,FTP-Patator,0.9920948616600791,253
+Transformer,Heartbleed,0.0,1
+Transformer,Infiltration,0.0,1
+Transformer,PortScan,0.0,1
+Transformer,SSH-Patator,0.9481481481481482,135
+Transformer,Web Attack  Brute Force,0.987012987012987,77
+Transformer,Web Attack  XSS,1.0,66
+GraphSAGE,Bot,0.0,9
+GraphSAGE,DDoS,0.9999063845721775,10682
+GraphSAGE,DoS GoldenEye,1.0,1854
+GraphSAGE,DoS Hulk,1.0,24069
+GraphSAGE,DoS Slowhttptest,0.7938931297709924,393
+GraphSAGE,DoS slowloris,0.994475138121547,724
+GraphSAGE,FTP-Patator,0.0,253
+GraphSAGE,Heartbleed,0.0,1
+GraphSAGE,Infiltration,0.0,1
+GraphSAGE,PortScan,0.0,1
+GraphSAGE,SSH-Patator,0.0,135
+GraphSAGE,Web Attack  Brute Force,0.0,77
+GraphSAGE,Web Attack  XSS,0.0,66
+Autoencoder,Bot,0.0,9
+Autoencoder,DDoS,0.41003557386257256,10682
+Autoencoder,DoS GoldenEye,0.17367853290183388,1854
+Autoencoder,DoS Hulk,0.6887282396443558,24069
+Autoencoder,DoS Slowhttptest,0.16793893129770993,393
+Autoencoder,DoS slowloris,0.23756906077348067,724
+Autoencoder,FTP-Patator,0.0,253
+Autoencoder,Heartbleed,1.0,1
+Autoencoder,Infiltration,0.0,1
+Autoencoder,PortScan,0.0,1
+Autoencoder,SSH-Patator,0.0,135
+Autoencoder,Web Attack  Brute Force,0.03896103896103896,77
+Autoencoder,Web Attack  XSS,0.030303030303030304,66
+Isolation Forest,Bot,0.0,9
+Isolation Forest,DDoS,0.0,10682
+Isolation Forest,DoS GoldenEye,0.0,1854
+Isolation Forest,DoS Hulk,0.08932651958951349,24069
+Isolation Forest,DoS Slowhttptest,0.0,393
+Isolation Forest,DoS slowloris,0.0,724
+Isolation Forest,FTP-Patator,0.0,253
+Isolation Forest,Heartbleed,1.0,1
+Isolation Forest,Infiltration,0.0,1
+Isolation Forest,PortScan,0.0,1
+Isolation Forest,SSH-Patator,0.0,135
+Isolation Forest,Web Attack  Brute Force,0.0,77
+Isolation Forest,Web Attack  XSS,0.0,66
+Fusion,Bot,0.0,9
+Fusion,DDoS,1.0,10682
+Fusion,DoS GoldenEye,0.9762675296655879,1854
+Fusion,DoS Hulk,1.0,24069
+Fusion,DoS Slowhttptest,0.638676844783715,393
+Fusion,DoS slowloris,0.8066298342541437,724
+Fusion,FTP-Patator,1.0,253
+Fusion,Heartbleed,1.0,1
+Fusion,Infiltration,0.0,1
+Fusion,PortScan,0.0,1
+Fusion,SSH-Patator,0.9777777777777777,135
+Fusion,Web Attack  Brute Force,1.0,77
+Fusion,Web Attack  XSS,1.0,66
